@@ -299,48 +299,36 @@ plt.title("Q-Learning Curve - CliffWalking-v1")
 plt.grid(True)
 plt.show()
 env.close()
-
-
-
 ```
----
 
 ## Output
 
-```text
-Final Q-table:
+##Final Q-table:
 <img width="382" height="380" alt="image" src="https://github.com/user-attachments/assets/9b88eb89-20f4-454a-aa4a-223a6cc0759f" />
 
 
 
-
-
-Estimated State-Value Function:
+## Estimated State-Value Function:
 <img width="720" height="215" alt="image" src="https://github.com/user-attachments/assets/04cf7b33-9d49-4064-8482-8486493dc97d" />
 
 
 
-
-
-
-Learned Policy:
+## Learned Policy:
 <img width="506" height="125" alt="image" src="https://github.com/user-attachments/assets/8beb1b63-6928-4243-824e-9f47aed7d2dd" />
 
 
 
 
-Average reward over last 1000 episodes:
+## Average reward over last 1000 episodes:
 <img width="922" height="640" alt="image" src="https://github.com/user-attachments/assets/65df2ea5-7fcd-4316-aafa-7904dcd8218b" />
 
-```
 
----
+
+
 
 ## Result
 The Q-Learning algorithm was successfully implemented using the CliffWalking-v1 environment, generating the Q-table, state-value function, learned policy and learning curve.
 
 ## Inference
 The negative Q-values represent expected cumulative penalties. The agent learns to minimize these penalties by selecting optimal actions to reach the goal through the shortest safe path while avoiding the cliff.
-
----
 
